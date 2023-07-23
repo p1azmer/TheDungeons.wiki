@@ -15,6 +15,9 @@
   <tr>
     <td>dungeons.command.editor - Access to the 'editor' sub-command</td>
   </tr>
+<tr>
+<td>dungeons.command.despawn - Access to the 'despawn' sub-command</td>
+</tr>
   <tr>
     <td>dungeons.command.drop - Access to the 'drop' sub-command</td>
   </tr>
