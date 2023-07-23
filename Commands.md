@@ -11,4 +11,7 @@
   <tr>
     <td>/dungeon drop - Drop the dungeon in world</td>
   </tr>
+<tr>
+<td>/dungeon despawn <* - all or dungeon-id> - Despawn specific dungeon
+</tr>
 </table>
