@@ -94,7 +94,7 @@ You are in the main settings menu of your dungeon, there are many tabs and minor
 **Item - Minimal Online** ⚊ This setting is responsible for what should be online on the server so that this dungeon can appear.<br>
 <img src="https://github.com/getplusm/Dungeons/assets/48393153/8f5bcecd-7524-4ada-8f03-26f9e376134e" width="560" height="350"><br>
 
->  👏This completes the dungeon setup. If there are any mistakes or misunderstandings, I'm waiting for you in [my discord channel](discord.gg/ajnPb3fdKq), and then we move on to setting up the keys.
+>  👏This completes the dungeon setup. If there are any mistakes or misunderstandings, I'm waiting for you in [my discord channel](https://discord.gg/ajnPb3fdKq), and then we move on to setting up the keys.
 
 # Key settings
 In order to proceed to setting the keys, you need to write the command /dungeon editor.<br>
@@ -111,5 +111,5 @@ I draw your attention to the fact that in the item only the name of the key will
 <img src="https://github.com/getplusm/Dungeons/assets/48393153/7a9abe16-61ae-46d6-9472-da384f22d1ec" width="560" height="350">
 <img src="https://github.com/getplusm/Dungeons/assets/48393153/9fbf8ddf-0a9d-4c68-b115-0fb52f89a9f0" width="560" height="350"><br>
 ***
-# Congratulations, your dungeon is up and running. If you have any suggestions or found a mistake, then I'm waiting for you [in the discord](discord.gg/ajnPb3fdKq)
+# Congratulations, your dungeon is up and running. If you have any suggestions or found a mistake, then I'm waiting for you [in the discord](https://discord.gg/ajnPb3fdKq)
 ***
