@@ -1,5 +1,5 @@
 <h1 align="center">Welcome to the Dungeons wiki!</h1>
-<h4 align="center">Take a look at Quiq Menu on the right side to browse wiki pages.</h4>
+<h5 align="center">Take a look at Quiq Menu on the right side to browse wiki pages.</h5>
 
 <p align="center">
   <a href='Setup'>Setup guide</a>  •
