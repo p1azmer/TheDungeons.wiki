@@ -3,9 +3,9 @@
 
 # 📖 General
 
-* [Setup guide](Setup)
-* [Commands](Commands)
-* [Permissions](Permissions)
+* [🔧Setup guide](Setup)
+* [📋Commands](Commands)
+* [📝Permissions](Permissions)
 
 # 👀 Other
-* [Placeholders](Placeholders)
+* [🌠Placeholders](Placeholders)
