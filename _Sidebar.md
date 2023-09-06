@@ -1,10 +1,11 @@
-📰 Quick Menu
-***
-📖 General
-***
+# 📰 Quick Menu
+<br>
+
+# 📖 General
+
 * [Setup guide](Setup)
 * [Commands](Commands)
 * [Permissions](Permissions)
-***
-👀 Other
+
+# 👀 Other
 * [Placeholders](Placeholders)
