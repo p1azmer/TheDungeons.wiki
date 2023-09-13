@@ -4,5 +4,5 @@
 <p align="center">
   <a href='Setup'>Setup guide</a>  •
   <a href='https://www.spigotmc.org/resources/111120/'>SpigotMC</a>  •
-  <a href='https://www.donationalerts.com/r/plazmer'>Donate</a>
+  <a href='https://boosty.to/p1azmer/donate'>Donate</a>
 </p>
