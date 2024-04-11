@@ -9,9 +9,9 @@
     <td>/dungeon editor - Editor Dungeon or Key</td>
   </tr>
   <tr>
-    <td>/dungeon drop - Drop the dungeon in world</td>
+    <td>/dungeon spawn <dungeon-id> <world> <x> <y> <z> - Drop the dungeon in world</td>
   </tr>
 <tr>
-<td>/dungeon despawn <* - all or dungeon-id> - Despawn specific dungeon
+<td>/dungeon del <* - all or dungeon-id> - Despawn specific dungeon
 </tr>
 </table>
