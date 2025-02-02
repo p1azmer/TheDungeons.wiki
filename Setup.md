@@ -1,4 +1,6 @@
-
+### IMPORTANT: Make sure you have the following plugins installed on your server:
+> WorldEdit or FAWE<br>
+> [Plazmer Engine](https://github.com/getplusm/Engine) (download the latest version)
 
 # How create a new dungeon
 To create a dungeon, you need only one action - enter the command `/dungeon editor`<br>
