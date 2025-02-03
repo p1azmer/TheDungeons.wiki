@@ -2,10 +2,10 @@
 > WorldEdit or FAWE<br>
 > [Plazmer Engine](https://github.com/getplusm/Engine) (download the latest version)
 
-# How create a new dungeon
+# How to create a new dungeon
 To create a dungeon, you need only one action - enter the command `/dungeon editor`<br>
 After that, in the menu that opens, click on the "Dungeons" tab<br>
-<img src="https://github.com/getplusm/Dungeons/assets/48393153/43814a3e-8056-4ed9-ae19-a47929332b24" width="560" height="350"><br>
+<img src="https://github.com/ladyrayne10/dungeons/blob/d38574d68b9b542775870a78d2574441ae18a888/dungeons_menu.png"><br><br>
 In this tab, you need to select an item in the bottom slot with the name "Create Dungeon"<br>
 <img src="https://github.com/getplusm/Dungeons/assets/48393153/f5766272-56ce-4bc0-8d1e-e9423830f0f0" width="560" height="350"><br>
 After you click on an item, the menu will close and you need to enter the ID of your new dungeon into the chat, ***without using a slash*** `/`<br>
