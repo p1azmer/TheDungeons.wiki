@@ -31,8 +31,10 @@ At the bottom of the dungeon settings menu, click on the "New Dungeon" icon to i
 <img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/create_new.png"><br>
 
 The dungeon settings menu will close, and you will be prompted to enter the dungeon ID in the chat.<br>
+<img src="https://github.com/getplusm/Dungeons/assets/48393153/f0ae6c14-1d84-4ca0-b64d-2780caa76c42" width="720" height="400"><br>
+
 For this tutorial, we'll use "dungeon_test" as the new dungeon ID, but you can choose your own.<br>
-<img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/create_dungeonID.png">
+<img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/create_dungeonID.png"><br>
 > _If you haven't decided on an ID yet, you can click **[Exit Edit Mode]** to return to the dungeon settings menu._ <br>
 
 Once you've come up with an ID for your dungeon, send it in chat by pressing enter and a new dungeon instance will be created! 👍<br>
