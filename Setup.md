@@ -1,23 +1,44 @@
+# Installation
+1. Start by downloading the latest version of the plugin via [this Modrinth Link](https://modrinth.com/plugin/dungeons).
+2. Place the downloaded plugin into your server's `plugins` folder.
+
 ### IMPORTANT: Make sure you have the following plugins installed on your server:
 > WorldEdit or FAWE<br>
 > [Plazmer Engine](https://github.com/getplusm/Engine) (download the latest version)
 
-# How to create a new dungeon
-To create a dungeon, you need only one action - enter the command `/dungeon editor`<br>
-After that, in the menu that opens, click on the "Dungeons" tab<br>
-<img src="https://github.com/ladyrayne10/dungeons/blob/d38574d68b9b542775870a78d2574441ae18a888/dungeons_menu.png"><br><br>
-In this tab, you need to select an item in the bottom slot with the name "Create Dungeon"<br>
-<img src="https://github.com/getplusm/Dungeons/assets/48393153/f5766272-56ce-4bc0-8d1e-e9423830f0f0" width="560" height="350"><br>
-After you click on an item, the menu will close and you need to enter the ID of your new dungeon into the chat, ***without using a slash*** `/`<br>
-<img src="https://github.com/getplusm/Dungeons/assets/48393153/f0ae6c14-1d84-4ca0-b64d-2780caa76c42" width="560" height="350"><br>
-***
-> 👍 Once you've come up with an ID for your dungeon, just send it to the chat and a new dungeon will be created!
+The plugin may not function properly if you do not have these additional plugins installed.<br>
 
-# Dungeon settings
-To set up your dungeon, you need to write the command `/dungeon editor`<br>
-This is the main plugin management menu.<br>
-There is an item for setting keys and dungeons.<br>
+Once installed, the plugin should run and come with a pre-built instance of a dungeon called **Preview Dungeon**.<br>
+You can use this for testing out the plugin or you can create a new dungeon from scratch.
 
+To open the dungeon GUI, you need only one action - enter the command `/dungeon editor` in the chat.<br>
+
+A menu will appear where you can see the settings for the dungeon.<br>
+<img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/dungeon_settings.png"><br>
+
+Here you can do the following:<br>
+* Create and setup the dungeon<br>
+* Add and edit the dungeon announcements using the **Announce Editor**<br>
+* Add and edit the keys that can be used in the dungeons<br>
+* Add and edit the mobs that spawn in the dungeons using the **Mob Editor**<br>
+
+
+# Creating a Dungeon
+To start creating a new dungeon instance, click on the "Dungeons" icon. This will open the dungeon settings.<br>
+<img src="https://github.com/ladyrayne10/dungeons/blob/d38574d68b9b542775870a78d2574441ae18a888/dungeons_menu.png"><br>
+
+At the bottom of the dungeon settings menu, click on the "New Dungeon" icon to initiate a new dungeon instance.<br>
+<img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/create_new.png"><br>
+
+The dungeon settings menu will close, and you will be prompted to enter the dungeon ID in the chat. For this tutorial, we'll use "dungeon_test" as the new dungeon ID, but you can choose your own:<br>
+<img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/create_dungeonID.png"><br>
+
+Once you've come up with an ID for your dungeon, just send it to the chat by pressing enter and a new dungeon instance will be created! 👍
+
+> _If you haven't decided on an ID yet, you can click **[Exit Edit Mode]** to return to the dungeon settings menu._
+
+
+# Setting up the Dungeon
 
 **_Now I will tell you how to set up a dungeon 👇_**
 
