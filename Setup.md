@@ -30,13 +30,16 @@ To start creating a new dungeon instance, click on the "Dungeons" icon. This wil
 At the bottom of the dungeon settings menu, click on the "New Dungeon" icon to initiate a new dungeon instance.<br>
 <img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/create_new.png"><br>
 
-The dungeon settings menu will close, and you will be prompted to enter the dungeon ID in the chat. For this tutorial, we'll use "dungeon_test" as the new dungeon ID, but you can choose your own:<br>
-<img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/create_dungeonID.png"><br>
+The dungeon settings menu will close, and you will be prompted to enter the dungeon ID in the chat.<br>
+For this tutorial, we'll use "dungeon_test" as the new dungeon ID, but you can choose your own.<br>
+<img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/create_dungeonID.png">
+> _If you haven't decided on an ID yet, you can click **[Exit Edit Mode]** to return to the dungeon settings menu._ <br>
 
-Once you've come up with an ID for your dungeon, just send it to the chat by pressing enter and a new dungeon instance will be created! 👍
+Once you've come up with an ID for your dungeon, send it in chat by pressing enter and a new dungeon instance will be created! 👍
+<img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/new_dungeon_instance.png"><br>
 
-> _If you haven't decided on an ID yet, you can click **[Exit Edit Mode]** to return to the dungeon settings menu._
-
+By default, the dungeon name will use the dungeon ID you typed in followed by a "Dungeon" suffix.<br>
+You can change this later when you set up the display name for the dungeon.
 
 # Setting up the Dungeon
 
@@ -119,6 +122,7 @@ You are in the main settings menu of your dungeon, there are many tabs and minor
 
 >  👏This completes the dungeon setup. If there are any mistakes or misunderstandings, I'm waiting for you in [my discord channel](https://discord.gg/ajnPb3fdKq), and then we move on to setting up the keys.
 
+<br>
 # Key settings
 In order to proceed to setting the keys, you need to write the command /dungeon editor.<br>
 In the menu that opens, select the right item - the keys.<br>
