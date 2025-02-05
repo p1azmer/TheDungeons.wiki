@@ -134,13 +134,13 @@ To set up a key, select the key you need and click on it.<br>
 In the menu that opens, you have the setting for the name of the key and the Item.<br>
 To change the name, simply click on the item and enter the name you need into the chat.<br>
 To change a key item, take any item from your inventory and put it in the item for the key.<br>
-I draw your attention to the fact that in the item only the name of the key will be changed to yours, but the description and texture will not be affected!
+I draw your attention to the fact that in the item only the name of the key will be changed to yours, but the description and texture will not be affected!<br>
 <img src="https://github.com/getplusm/Dungeons/assets/48393153/7a9abe16-61ae-46d6-9472-da384f22d1ec" width="560" height="350">
 <img src="https://github.com/getplusm/Dungeons/assets/48393153/9fbf8ddf-0a9d-4c68-b115-0fb52f89a9f0" width="560" height="350"><br>
 
 
 ***
 
-# Congratulations, your dungeon is up and running!
-
+## Congratulations, your dungeon is up and running!
 If you have any suggestions or found a bug, please visit me [in my discord channel](https://discord.gg/ajnPb3fdKq).
+***
