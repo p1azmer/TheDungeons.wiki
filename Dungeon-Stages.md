@@ -1,4 +1,4 @@
-# Dungeon Stages
+# Generation
 
 Before we begin setting up the dungeon and its parts, let's first understand how the dungeon generation process works.
 
