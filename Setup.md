@@ -85,9 +85,10 @@ It will allow you to:<br>
 * Choose which mobs spawn in the dungeon<br>
 
 ### Enabled Dungeon
-When you create a new instance of a dungeon, this setting is enabled by default. Clicking the icon toggles between Yes and No.<br>
-You can leave this as is but I highly recommend you set this setting to "No" if you are creating a dungeon for the first time.<br>
-Setting this option to "No" will also stop the dungeon from generating in the world.<br>
+When you create a new instance of a dungeon, this setting is enabled by default.<br>
+Clicking the icon toggles between Yes and No. You can leave this as is but I highly recommend<br>
+setting this to "No" if you are creating a dungeon for the first time.<br>
+Setting this option to "No" will stop the dungeon from generating in the world.<br>
 <img src="https://github.com/ladyrayne10/dungeons/blob/09a4948622309a82e869e5f46b14cd58fb08a5dc/dungeon_enable.png">
 
 ### Click Timer
