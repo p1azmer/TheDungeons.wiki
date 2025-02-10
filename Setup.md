@@ -1,12 +1,14 @@
+> [!IMPORTANT]
+> Make sure you have the following plugins installed on your server:<br>
+> * WorldEdit or FAWE
+> * [Plazmer Engine](https://github.com/getplusm/Engine) (download the latest version)
+>
+> The plugin may not function properly if you do not have these additional plugins installed.
+
 # Installation
-1. Start by downloading the latest version of the plugin via [this Modrinth Link](https://modrinth.com/plugin/dungeons).
-2. Place the downloaded plugin into your server's `plugins` folder.
-
-### IMPORTANT: Make sure you have the following plugins installed on your server:
-> WorldEdit or FAWE<br>
-> [Plazmer Engine](https://github.com/getplusm/Engine) (download the latest version)
-
-The plugin may not function properly if you do not have these additional plugins installed.<br>
+1. Download the latest version of **TheDungeons** plugin via this [**Modrinth**](https://modrinth.com/plugin/dungeons) or [**Spigot**](https://www.spigotmc.org/resources/%E2%9A%94%EF%B8%8Fthedungeons-automatic-generation-in-any-world.111120/) link.
+2. Place the downloaded plugins into your server's `plugins` folder.
+<br>
 
 Once installed, the plugin should run and come with a pre-built instance of a dungeon called **Preview Dungeon**.<br>
 You can use this for testing out the plugin or you can create a new dungeon from scratch.
@@ -16,12 +18,13 @@ To open the dungeon GUI, you need only one action - enter the command `/dungeon 
 A menu will appear where you can see the settings for the dungeon.<br>
 <img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/dungeon_settings.png"><br>
 
-Here you can do the following:<br>
+Here you can do the following actions:<br>
 * Create and setup the dungeon<br>
 * Add and edit the dungeon announcements using the **Announce Editor**<br>
 * Add and edit the keys that can be used in the dungeons<br>
 * Add and edit the mobs that spawn in the dungeons using the **Mob Editor**<br>
 
+***
 
 # Creating a Dungeon
 To start creating a new dungeon instance, click on the "Dungeons" icon. This will open the dungeon settings.<br>
@@ -33,20 +36,24 @@ At the bottom of the dungeon settings menu, click on the "New Dungeon" icon to i
 The dungeon settings menu will close, and you will be prompted to enter the dungeon ID in the chat.<br>
 <img src="https://github.com/getplusm/Dungeons/assets/48393153/f0ae6c14-1d84-4ca0-b64d-2780caa76c42" width="720" height="400"><br>
 
+> [!NOTE]
+> _If you haven't decided on a dungeon ID yet, you can click **[Exit Edit Mode]** to return to the dungeon settings menu._
+
 For this tutorial, we'll use "dungeon_test" as the new dungeon ID, but you can choose your own.<br>
 <img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/create_dungeonID.png"><br>
-> _If you haven't decided on an ID yet, you can click **[Exit Edit Mode]** to return to the dungeon settings menu._ <br>
 
-Once you've come up with an ID for your dungeon, send it in chat by pressing enter and a new dungeon instance will be created! 👍<br>
+Once you've typed the dungeon ID, send it in chat by pressing enter and a new dungeon instance will be created! 👍<br>
 <img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/new_dungeon_instance.png"><br>
 
 By default, the dungeon name will use the dungeon ID you typed in followed by a "Dungeon" suffix.<br>
 You can change this later when you set up the display name for the dungeon.<br>
 
+***
+
 # Setting up the Dungeon
 Before we begin setting up the dungeon and its parts, let's first understand how the dungeon generation process works.
 
-## Dungeon Generation
+## Stage Settings
 
 The dungeon goes through several stages of generation:
 Stage | Description
@@ -58,15 +65,43 @@ CLOSED | The dungeon has spawned but is not open yet.
 WAITING_PLAYERS | Players can enter the dungeon area and explore.
 OPENING | The dungeon opens and the chests fill with rewards, mobs appear, and holograms are set up.
 OPENED | The dungeon is fully open and mobs/effects are activated.
-DELETING | All active modules are cleaned up; the dungeon closes and gets deleted soon after.
+DELETING | All active modules are cleaned up; the dungeon closes and gets deleted.
 CANCELLED | This stage occurs if something goes wrong.
-REBOOTED | The dungeon resets and returns to the FREEZE stage.
 
 You can view these different stages by clicking on the **Stage Settings** icon in the dungeon settings menu.<br>
 <img src="https://github.com/ladyrayne10/dungeons/blob/496e5af5567c848e9505b3dc949cfdbfa93f4036/dungeon_stage_menu.png">
 
 You can set timers to each of these stages but we'll get to part that later on.<br>
 
+## Main Settings
+The next thing you need to know is the main settings for the dungeon. These settings control how your dungeon works.<br>
+<img src="https://github.com/ladyrayne10/dungeons/blob/7bb93bb079ea27c6b80c92de72474fc2da2daddb/dungeon_main_menu.png">
+
+It will allow you to:<br>
+* Enable or disable the dungeon instance you created<br>
+* Use a click timer for the dungeon<br>
+* Allow players into the dungeon area when it's close<br>
+* Specify the number of online players needed to activate the dungeon<br>
+* Choose which mobs spawn in the dungeon<br>
+
+### Enabled Dungeon
+When you create a new instance of a dungeon, this setting is enabled by default. Clicking the icon toggles between Yes and No.<br>
+You can leave this as is but I highly recommend you set this setting to "No" if you are creating a dungeon for the first time.<br>
+<img src="https://github.com/ladyrayne10/dungeons/blob/09a4948622309a82e869e5f46b14cd58fb08a5dc/dungeon_enable.png">
+
+### Click Timer
+_(wiki entry in progress)_
+
+### Player Roaming (Let players when close)
+_(wiki entry in progress)_
+
+### Minimal Online
+_(wiki entry in progress)_
+
+### Dungeon Mobs
+_(wiki entry in progress)_
+
+***
 
 **_Now I will tell you how to set up a dungeon 👇_**
 
@@ -148,6 +183,7 @@ You are in the main settings menu of your dungeon, there are many tabs and minor
 >  👏This completes the dungeon setup. If there are any mistakes or misunderstandings, I'm waiting for you in [my discord channel](https://discord.gg/ajnPb3fdKq), and then we move on to setting up the keys.
 
 <br>
+
 # Key settings
 In order to proceed to setting the keys, you need to write the command /dungeon editor.<br>
 In the menu that opens, select the right item - the keys.<br>
