@@ -2,6 +2,7 @@
 
 
 # 📖 General
+* [Plugin Overview](Overview)
 
 # 🔧Setup guide
   * [Installation](Setup)
