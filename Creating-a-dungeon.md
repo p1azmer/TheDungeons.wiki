@@ -1,5 +1,5 @@
-<a id="next-page"></a>
-# Creating a Dungeon
+<a id="new-dungeon"></a>
+# New dungeon instance
 To start creating a new dungeon instance, click on the "Dungeons" icon. This will open the dungeon settings.<br>
 <img src="https://github.com/ladyrayne10/dungeons/blob/d38574d68b9b542775870a78d2574441ae18a888/dungeons_menu.png"><br>
 
