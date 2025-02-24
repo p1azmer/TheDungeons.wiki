@@ -1,9 +1,13 @@
-> [!NOTE]
-> Before we begin setting up the dungeon and its parts, let's first understand how the dungeon generation process works.<br>
+
+***
+
+Before we begin setting up the dungeon and its parts, let's first understand how the dungeon generation process works.<br>
+
+Dungeons are created through a series of different stages. These stages handle the different processes that the dungeon has to pass in order to spawn and run correctly.
 
 ## Stage Settings
 
-The dungeon goes through several stages of generation:
+The different stages of dungeon generation are as follows:
 Stage | Description
 ------------ | -------------
 FREEZE | All active dungeons are queued up and waiting their turn.
