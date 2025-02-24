@@ -1,7 +1,7 @@
 <a id="new-dungeon"></a>
 > [!TIP]
-> _The plugin comes with a pre-built instance of a dungeon called **Preview Dungeon** so you may skip this step. If you do not wish_<br>
-> _to use the pre-built instance of the dungeon, you can start creating your own by following the steps below._<br>
+> _The plugin comes with a pre-built instance of a dungeon called **Preview Dungeon** so you may skip this step. If you do not_<br>
+> _wish to use the pre-built instance of the dungeon, you can start creating your own by following the steps below._<br>
 
 # New dungeon instance
 To create a new dungeon instance, click on the "Dungeons" icon. This will open the dungeon settings.<br>
