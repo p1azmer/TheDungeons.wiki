@@ -4,7 +4,7 @@
 # 📖 General
 
 * [🔧Setup guide](Setup)
-  * [Creating a Dungeon](new-dungeon)
+  * [Creating a Dungeon](creating-a-dungeon)
 * [📋Commands](Commands)
 * [📝Permissions](Permissions)
 
