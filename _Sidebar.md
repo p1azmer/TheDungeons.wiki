@@ -3,8 +3,8 @@
 
 # 📖 General
 
-* [🔧Setup guide](Setup)
-  * [Installation](#Installation)
+# 🔧Setup guide
+  * [Installation](Setup)
   * [Creating a Dungeon](creating-a-dungeon)
 * [📋Commands](Commands)
 * [📝Permissions](Permissions)
