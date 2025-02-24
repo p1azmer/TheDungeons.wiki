@@ -15,7 +15,7 @@ The dungeon settings menu will close, and you will be prompted to enter the dung
 > [!TIP]
 > _If you haven't decided on a dungeon ID yet, you can click **[Exit Edit Mode]** to return to the dungeon settings menu._
 <br>
-For this tutorial, we'll use "dungeon_test" as the new dungeon ID, but you can choose your own.<br>
+For this tutorial, we'll use "dungeon_test" as the new dungeon ID, but you can use a different ID name.<br>
 <img src="https://github.com/ladyrayne10/dungeons/blob/1601c60d7b7fb097f87592c96b1e905e36fc5bef/create_dungeonID.png"><br>
 <br>
 Once you've typed the dungeon ID, send it in chat by pressing enter and a new dungeon instance will be created! 👍<br>
