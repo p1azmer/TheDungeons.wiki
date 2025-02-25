@@ -7,7 +7,7 @@
 # 🔧Setup guide
   * [Installation](Setup)
     * [Creating the Dungeon](creating-a-dungeon)
-    * [Setting up the Dungeon](setting-up-a-dungeon)
+    * [Setting up the Dungeon](dungeon-stages-and-main-setting)
 * [📋Commands](Commands)
 * [📝Permissions](Permissions)
 
