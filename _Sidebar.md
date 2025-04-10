@@ -8,6 +8,7 @@
   * [Installation](Setup)
     * [Creating the Dungeon](creating-a-dungeon)
     * [Setting up the Dungeon](dungeon-stages-and-main-settings)
+    * [Other Settings](other-settings)
 * [📋Commands](Commands)
 * [📝Permissions](Permissions)
 
